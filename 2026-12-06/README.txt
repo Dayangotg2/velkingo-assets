@@ -1,0 +1,1 @@
+Velkingo THE RECORD 2026-12-06 card asset
