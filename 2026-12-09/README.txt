@@ -1,0 +1,1 @@
+Velkingo 2026-12-09 THE MECHANISM card. Type only, no photograph. Caption: cap-2026-12-09-mechanism.clean.txt (502 bytes, pipeline PASS).
